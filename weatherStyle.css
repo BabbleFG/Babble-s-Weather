@@ -1,0 +1,66 @@
+h1{
+    color: rgb(10, 87, 254);
+    font-size: 90px;
+    text-align: center;
+    text-shadow: 12px 12px 20px rgba(29, 75, 202, 0.5);
+} 
+body{
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+.backGroundImage{
+    background-image: url('https://ncas.ac.uk/app/uploads/2020/05/Climate-Weather-Blue-Clouds-1280px.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.border{
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: lightblue;
+    opacity: 0.8;
+    width: 300px;
+    height:100px;
+    margin: auto;
+    text-align: center;
+    font-size: 1.5em;   
+    color: darkblue;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+.WeatherInfo{
+    font-size: 20px;
+    color: darkblue;
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid black;
+    background-color: lightblue;
+    width: 700px;
+    height: 500px;
+    padding-top: 20px;
+    margin:auto; 
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    font-family: Arial, sans-serif;
+    opacity: 0.9;
+    margin-top: 20px;
+}
+#weatherResult{
+    font-size: 30px;
+    color: rgb(1, 41, 241);
+    text-align: center;
+    border-radius: 5px;
+    background-color: lightblue;
+    width: 700px;
+    height: 300px;
+    padding-top: 20px;
+    margin:auto; 
+    font-family: Arial, sans-serif;
+ 
+}
+
+#weatherResult h3 {
+color: rgb(10, 87, 254);
+    font-size: 70px;
+margin-top: -40px;
+    text-shadow: 12px 12px 20px rgba(29, 75, 202, 0.5);
+}
